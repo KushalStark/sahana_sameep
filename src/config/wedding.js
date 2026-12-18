@@ -266,7 +266,7 @@ export const weddingConfig = {
     title: "Kindly RSVP",
     subtitle: "Let us know if you'll be joining our special day",
     deadline: "Please reply by 25 January 2027",
-    endpoint: "", // Optional: Paste your Google Apps Script Web App URL here or in .env as VITE_RSVP_ENDPOINT
+    endpoint: "https://script.google.com/macros/s/AKfycbx7TkQFI4jMh-NFJ2eviaS8lrluYgSYuH8gS9Eti2k7EKecXLSqzdHou3hAbTTplJLI/exec", // Google Apps Script Web App URL for Google Sheets RSVPs
     demoModeNotice: "Demo Mode: No backend URL configured. Submissions validate and simulate locally.",
   },
 
