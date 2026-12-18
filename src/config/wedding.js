@@ -206,28 +206,6 @@ export const weddingConfig = {
     ]
   },
 
-  // Dress Code Guidance
-  dressCode: {
-    enabled: true,
-    title: "Attire & Dress Code",
-    subtitle: "Celebrate with us in traditional elegance",
-    events: [
-      {
-        id: "ceremony",
-        title: "Wedding Ceremony",
-        titleKannada: "ಮುಹೂರ್ತ ಸಮಾರಂಭ",
-        tag: "Traditional / Ethnic Attire",
-        description: "Silk Sarees, Dhotis, Kurta-Pyjamas & Festive Pastels",
-        palette: [
-          { name: "Festive Gold", hex: "#D4AF37" },
-          { name: "Kasturi Yellow", hex: "#E5BA42" },
-          { name: "Kumkum Crimson", hex: "#8B2628" },
-          { name: "Pastel Mint", hex: "#7E9F7A" },
-        ],
-      }
-    ]
-  },
-
   // Family Note & Portrait Presentation
   familyNote: {
     heading: "THE FAMILIES BEHIND OUR CELEBRATION",
@@ -267,18 +245,10 @@ export const weddingConfig = {
       {
         id: "railway",
         title: "Nearest Railway",
-        name: "Ripponpete Station (RPP) / Shivamogga (SMET)",
-        distance: "Ripponpete station is within 2 km",
-        note: "Prepaid autos and local transit available to Sagara Road.",
+        name: "Arasalu Railway Station",
+        distance: "7 km away from the venue",
+        note: "Convenient road connectivity to Vishwamanava Sabhabhavana, Sagara Road, Ripponpete.",
         link: "https://www.irctc.co.in/"
-      },
-      {
-        id: "airport",
-        title: "Nearest Airports",
-        name: "Shivamogga Airport (RQY) / Mangaluru (IXE)",
-        distance: "Approx. 45 km from Shivamogga Airport",
-        note: "Direct cab and taxi connectivity available.",
-        link: "https://www.google.com/maps?ll=14.002067,75.256803&z=15&t=m&hl=en-US&gl=US&mapclient=embed&cid=15410651585215520925"
       }
     ]
   },

@@ -19,7 +19,6 @@ import Gallery from './components/Gallery';
 import RSVP from './components/RSVP';
 import FamilyMessage from './components/FamilyMessage';
 import TravelStay from './components/TravelStay';
-import DressCode from './components/DressCode';
 import Footer from './components/Footer';
 import ShareModal from './components/ShareModal';
 
@@ -180,9 +179,6 @@ export default function App() {
 
           {/* Section 14: Travel & Stay Information */}
           <TravelStay travel={weddingConfig.travel} />
-
-          {/* Section 15: Dress Code Section with Interactive 3D Flip Cards */}
-          <DressCode dressCode={weddingConfig.dressCode} />
         </main>
 
         {/* Section 18: Footer & Thank You */}

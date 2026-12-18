@@ -1,10 +1,10 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Plane, Train, Building2, ExternalLink } from 'lucide-react';
+import { MapPin, Train, Building2, ExternalLink } from 'lucide-react';
 import { LotusMotif, OrnamentalDivider } from '../assets/BotanicalElements';
 
 const travelIcons = {
-  airport: Plane,
+  'venue-map': MapPin,
   railway: Train,
   stay: Building2,
 };
@@ -29,8 +29,14 @@ export default function TravelStay({ travel }) {
           <OrnamentalDivider className="max-w-[200px] mx-auto text-gold" />
         </div>
 
-        {/* 3 Travel Cards Grid (1 Col Mobile, 3 Cols Tablet/Desktop) */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+        {/* Travel Cards Grid (1 Col Mobile, 2 Cols Tablet/Desktop) */}
+        <div
+          className={`grid grid-cols-1 gap-6 mx-auto ${
+            travel.cards.length === 2
+              ? 'md:grid-cols-2 max-w-3xl'
+              : 'md:grid-cols-3 max-w-5xl'
+          }`}
+        >
           {travel.cards.map((card, idx) => {
             const IconComponent = travelIcons[card.id] || Building2;
             return (
